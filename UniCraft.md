@@ -17,4 +17,4 @@ In order to define a concrete Strategy it is necessary to implement the `compute
 ### Tactic
 While the Strategy decides _what_ to do a Tactic decides _how_ to do a specific task.
 
-In orfer to define a concrete Tactic it is necessaty to implement the _execute()_ method.
+In orfer to define a concrete Tactic it is necessaty to implement the `execute()` method.
