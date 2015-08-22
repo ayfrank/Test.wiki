@@ -1,4 +1,4 @@
-* [Home|Home]
-* [Starcraft|Starcraft]
-* [BWAPI|BWAPI]
-  * BWTA
+* [[Home|Home]]
+* [[Starcraft|Starcraft][
+* [[BWAPI|BWAPI]]
+  * [[BWTA|BWTA]]
