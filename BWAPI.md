@@ -8,7 +8,6 @@ In order to implement the AI module it is necessary to inherit from the abstract
 
 The main concept in BWAPI is the [Unit](http://bwapi.github.io/class_b_w_a_p_i_1_1_unit_interface.html). The framework provides the functionality to iterate on own units and enemy units (if they are visible) through the [PlayerInterface](http://bwapi.github.io/class_b_w_a_p_i_1_1_player_interface.html).
 
-You can get the unity type with the appropriate function you can also give orders to unity (e.g. move, attack, gather, build, train, etc).
-Here is a first example in which the agent gathers minerals and builds supply depots when needed (when the troops reached the cap given by the supply depots currently owned). [VIDEO]
+[Here](https://github.com/ayfrank/UniCraft/tree/master/ExampleAIModule) is a first example in which the agent gathers minerals and builds supply depots when needed (when the troops reached the cap given by the supply depots currently owned). [[VIDEO](https://vid.me/5H2v)]
 
-Here is an example in which the agent builds some other building using the game AI to find a place to build. [VIDEO]
+[Here](https://github.com/ayfrank/UniCraft/tree/master/ExampleAIModule2) is an example in which the agent builds some other building using the game AI to find a place to build. [[VIDEO](https://vid.me/FIYF)]
