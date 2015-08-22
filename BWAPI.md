@@ -6,7 +6,7 @@ First of all download and install the [lastest BWAPI release](https://github.com
 In order to implement the AI module it is necessary to inherit from the abstract class AIModule.
 [Here](http://bwapi.github.io/class_b_w_a_p_i_1_1_a_i_module.html) is the list of functions to override with a brief description.
 
-The main concept in BWAPI is the "unit". The framework provides the functionality to iterate on own units and enemy units (if they are visible).
+The main concept in BWAPI is the ["Unit"](http://bwapi.github.io/class_b_w_a_p_i_1_1_unit_interface.html). The framework provides the functionality to iterate on own units and enemy units (if they are visible).
 
 You can get the unity type with the appropriate function you can also give orders to unity (e.g. move, attack, gather, build, train, etc).
 Here is a first example in which the agent gathers minerals and builds supply depots when needed (when the troops reached the cap given by the supply depots currently owned). [VIDEO]
