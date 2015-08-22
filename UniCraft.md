@@ -20,7 +20,7 @@ While the Strategy decides _what_ to do a Tactic decides _how_ to do a specific 
 In order to define a concrete Tactic it is necessaty to implement the `execute()` method.
 
 ### KnowledgeBase
-It stores some game information that BWAPI doesn't provides.
+It stores some game information that [[BWAPI|BWAPI]] doesn't provides.
 
 ### Utility
 It provides some useful features that a Tactic can choose to utilize.
