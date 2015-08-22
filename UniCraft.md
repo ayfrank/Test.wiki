@@ -10,6 +10,6 @@ It is the "brain" of the framework. The Strategy decides every frame of the game
 
 It is an abstract class, its main methods are `compute()` and `performActionsOfThisStep()`.
 
-compute() is a final method that iterate on a collections of Tactic and call
+`performActionsOfThisStep()` just iterates on a collection of Tactic and call the method execute() of the Tactic class.
 
 In order to define a concrete Strategy it is necessary to redifine performActionsOfThisStep()
