@@ -18,3 +18,6 @@ In order to define a concrete Strategy it is necessary to implement the `compute
 While the Strategy decides _what_ to do a Tactic decides _how_ to do a specific task.
 
 In order to define a concrete Tactic it is necessaty to implement the `execute()` method.
+
+### KnowledgeBase
+It stores some game information that BWAPI doesn't provides.
