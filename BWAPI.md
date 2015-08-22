@@ -1,0 +1,1 @@
+The [Brood War Application Programming Interface](http://bwapi.github.io/index.html) (BWAPI) is a framework written in C++ that allows you to interact with Starcraft: Broodwar.
