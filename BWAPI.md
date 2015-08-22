@@ -1,1 +1,14 @@
-The [Brood War Application Programming Interface](http://bwapi.github.io/index.html) (BWAPI) is a framework written in C++ that allows to interact with Starcraft: Broodwar.
+The [Brood War Application Programming Interface](http://bwapi.github.io) (BWAPI) is a framework written in C++ that allows to interact with Starcraft: Broodwar.
+
+## Getting Started
+First of all download and install the [lastest BWAPI release](https://github.com/bwapi/bwapi/releases) (at the time of writing this article the lastest versione is BWAPI 4.1.2).
+
+In order to implement the AI module it is necessary to inherit from the abstract class AIModule.
+Here is the list of functions to override with a brief description.
+
+The main concept in BWAPI is the "unit". The framework provides the functionality to iterate on own units and enemy units (if they are visible).
+
+You can get the unity type with the appropriate function you can also give orders to unity (e.g. move, attack, gather, build, train, etc).
+Here is a first example in which the agent gathers minerals and builds supply depots when needed (when the troops reached the cap given by the supply depots currently owned). [VIDEO]
+
+Here is an example in which the agent builds some other building using the game AI to find a place to build. [VIDEO]
