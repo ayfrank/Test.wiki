@@ -3,7 +3,7 @@
 [![](https://raw.githubusercontent.com/ayfrank/UniCraft/master/docs/Architecture1_0.png)](https://raw.githubusercontent.com/ayfrank/UniCraft/master/docs/Architecture1_0.png)
 
 ## Framework
-The framework can be divided into two main branches: **Strategy** and **Tactics**.
+The framework can be divided into two main branches: **Strategy** and **Tactic**.
 
 ### Strategy
 It is the "brain" of the framework. The Strategy decides every game frame _what_ to do.
