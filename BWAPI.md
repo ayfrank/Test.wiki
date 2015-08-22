@@ -1,7 +1,7 @@
 The [Brood War Application Programming Interface](http://bwapi.github.io) (BWAPI) is a framework written in C++ that allows to interact with Starcraft: Broodwar.
 
 ## Getting Started
-First of all download and install the [lastest BWAPI release](https://github.com/bwapi/bwapi/releases) (at the time of writing this article the lastest versione is BWAPI 4.1.2).
+First of all download and install the [lastest BWAPI release](https://github.com/bwapi/bwapi/releases) (at the time of writing this article the lastest versione of BWAPI is 4.1.2).
 
 In order to implement the AI module it is necessary to inherit from the abstract class AIModule.
 Here is the list of functions to override with a brief description.
