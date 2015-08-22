@@ -23,4 +23,4 @@ In order to define a concrete Tactic it is necessaty to implement the `execute()
 It stores some game information that [[BWAPI|BWAPI]] doesn't provides.
 
 ### Utility
-It provides some useful features that a Tactic can choose to utilize.
+It provides some useful features that a Tactic can choose to use.
