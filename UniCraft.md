@@ -12,4 +12,4 @@ It is an abstract class, its main methods are `compute()` and `performActionsOfT
 
 `performActionsOfThisStep()` iterates on a collection of Tactic and calls for each Tactic the own `execute()` method.
 
-In order to define a concrete Strategy it is necessary to implement the `compute()` method which should create the collection of Tactic to execute evrey game frame.
+In order to define a concrete Strategy it is necessary to implement the `compute()` method which should create the collection of Tactic to execute every game frame.
