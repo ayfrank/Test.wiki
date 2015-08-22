@@ -1,4 +1,4 @@
 * Home
 * Starcraft
 * BWAPI
-* * BWTA
+  * BWTA
